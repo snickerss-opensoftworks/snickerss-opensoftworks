@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=0x502&style=for-the-badge&color=9c57b3&labelColor=0f0f0f&label=PROFILE+VIEWS" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=snickerss-opensoftworks&style=for-the-badge&color=9c57b3&labelColor=0f0f0f&label=PROFILE+VIEWS" alt="Profile Views" />
 
 </div>
 
@@ -45,15 +45,15 @@ I build things — websites, exploits, tools. Started young, still learning, alr
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=0x502&show_icons=true&theme=transparent&title_color=b36fd4&text_color=c8c8c8&icon_color=9c57b3&border_color=191919&bg_color=0f0f0f&hide_border=false&count_private=true" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=snickerss-opensoftworks&show_icons=true&theme=transparent&title_color=b36fd4&text_color=c8c8c8&icon_color=9c57b3&border_color=191919&bg_color=0f0f0f&hide_border=false&count_private=true" />
 &nbsp;&nbsp;
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0x502&layout=compact&theme=transparent&title_color=b36fd4&text_color=c8c8c8&border_color=191919&bg_color=0f0f0f&hide_border=false&langs_count=6" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=snickerss-opensoftworks&layout=compact&theme=transparent&title_color=b36fd4&text_color=c8c8c8&border_color=191919&bg_color=0f0f0f&hide_border=false&langs_count=6" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=0x502&theme=transparent&background=0f0f0f&border=191919&ring=9c57b3&fire=b36fd4&currStreakLabel=c8c8c8&sideLabels=888888&currStreakNum=fafafa&sideNums=fafafa&dates=555555" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=snickerss-opensoftworks&theme=transparent&background=0f0f0f&border=191919&ring=9c57b3&fire=b36fd4&currStreakLabel=c8c8c8&sideLabels=888888&currStreakNum=fafafa&sideNums=fafafa&dates=555555" />
 
 </div>
 
